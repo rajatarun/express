@@ -11,7 +11,7 @@ var test = app.get('env') === 'test'
 
 if (!test) app.use(logger('dev'));
 
-// error handling middleware have an arity of 4
+// error handling middleware has an arity of 4
 // instead of the typical (req, res, next),
 // otherwise they behave exactly like regular
 // middleware, you may have several of them,
